@@ -38,6 +38,9 @@ export const authServiceMock = {
       user: { ...mockUsers[0], phone_masked: '***6688' },
     }, 500);
   },
+  getProfile() {
+    return delay(mockUsers[0]);
+  },
 };
 
 // ============ Help Requests ============

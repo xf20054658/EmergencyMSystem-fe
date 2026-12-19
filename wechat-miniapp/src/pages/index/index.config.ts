@@ -1,4 +1,4 @@
 export default definePageConfig({
-  navigationBarTitleText: '应急互助',
+  navigationBarTitleText: '洪涝应急',
   navigationStyle: 'custom',
 });

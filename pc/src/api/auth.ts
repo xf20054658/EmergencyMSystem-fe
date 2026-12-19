@@ -33,7 +33,7 @@ export const authApi = {
 
   /** 获取当前用户信息 */
   getProfile: () =>
-    get<User>('/auth/profile'),
+    get<User>('/user/profile'),
 
   /** 刷新 Token */
   refreshToken: () =>

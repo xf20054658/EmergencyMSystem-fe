@@ -17,10 +17,10 @@ import type {
 // ---- Auth ----
 const _authService = {
   sendOtp(phone: string) {
-    return api.post<{ message: string }>('/auth/send-otp', { phone });
+    return api.post<{ message: string }>('/auth/otp/send', { phone });
   },
   loginByOtp(phone: string, code: string) {
-    return api.post<LoginResponse>('/auth/login-otp', { phone, code });
+    return api.post<LoginResponse>('/auth/login/phone', { phone, code });
   },
   loginByWx(data: { js_code: string; encryptedData: string; iv: string }) {
     return api.post<LoginResponse>('/auth/login-wx', data);
@@ -53,7 +53,7 @@ const _matchService = {
     return api.put<Match>(`/matches/${matchId}/accept`);
   },
   complete(matchId: string) {
-    return api.put<Match>(`/matches/${matchId}/complete`);
+    return api.post<Match>(`/matches/${matchId}/complete`);
   },
 };
 
